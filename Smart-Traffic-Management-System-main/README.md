@@ -180,7 +180,4 @@ All endpoints are prefixed with `/api`.
 | | `GET` | `/api/analytics/export/vehicles` | Download Vehicles CSV report |
 | | `GET` | `/api/analytics/export/roads` | Download Roads CSV report |
 
----
 
-## 🔒 Note on Educational Use
-This is an educational traffic management simulation. It does not connect to or control actual public-road infrastructure.
